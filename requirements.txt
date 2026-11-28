@@ -1,0 +1,13 @@
+# App (the pickles were saved with scikit-learn 1.9.0)
+scikit-learn==1.9.0
+pandas
+joblib
+streamlit
+
+# Notebook
+numpy
+matplotlib
+seaborn
+xgboost
+lightgbm
+shap
